@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Hub Digital System - Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header>
+    <div class="nav-container">
+      <div class="logo">
+        <a href="index.html">Campus Hub</a>
+      </div>
+      <nav>
+        <a href="index.html" class="nav-link" data-translate="nav_home">Home</a>
+        
+        <!-- Services Dropdown -->
+        <div class="dropdown">
+          <button class="dropdown-btn" aria-haspopup="true" aria-expanded="false">
+            <span data-translate="nav_services">Services</span>
+            <svg width="12" height="12" viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg>
+          </button>
+          <div class="dropdown-content">
+            <a href="stationery.html" data-translate="nav_stationery">Stationery</a>
+            <a href="restaurants.html" data-translate="nav_restaurants">Restaurants</a>
+            <a href="drinks.html" data-translate="nav_drinks">Water & Drinks</a>
+            <a href="apartments.html" data-translate="nav_apartments">Apartment Dealers</a>
+          </div>
+        </div>
+
+        <a href="#about" class="nav-link" data-translate="nav_about">About Us</a>
+        <a href="#faqs" class="nav-link" data-translate="nav_faqs">FAQ's</a>
+        
+        <!-- Settings Gear Icon -->
+        <button id="settings-trigger" class="settings-trigger" aria-label="Open Settings">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M19.14 12.94c.04-.3.06-.61.06-.94 0-.32-.02-.64-.07-.94l2.03-1.58c.18-.14.23-.41.12-.61l-1.92-3.32c-.12-.22-.37-.29-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54c-.04-.24-.24-.41-.48-.41h-3.84c-.24 0-.43.17-.47.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96c-.22-.08-.47 0-.59.22L2.74 8.87c-.12.21-.08.47.12.61l2.03 1.58c-.05.3-.09.63-.09.94s.02.64.07.94l-2.03 1.58c-.18.14-.23.41-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.47-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32c.12-.22.07-.47-.12-.61l-2.01-1.58zM12 15.6c-1.98 0-3.6-1.62-3.6-3.6s1.62-3.6 3.6-3.6 3.6 1.62 3.6 3.6-1.62 3.6-3.6 3.6z"/>
+          </svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section with Typewriter Effect -->
+  <main>
+    <section class="hero">
+      <h1 class="scroll-typewriter" data-translate="hero_title">CAMPUS HUB DIGITAL SYSTEM</h1>
+      <p data-translate="hero_subtitle">Your all-in-one digital portal for university campus life. Access stationery services, restaurants, refreshments, and apartment listings near campus, custom-tailored for students.</p>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section" id="services">
+      <h2 class="section-title scroll-typewriter" data-translate="section_services">Our Core Services</h2>
+      <div class="grid">
+        
+        <!-- Stationery Card -->
+        <article class="card">
+          <div class="card-img-container">
+            <img src="images/stationery.png" alt="Stationery Service" class="card-img">
+          </div>
+          <div class="card-content">
+            <h3 class="card-title" data-translate="nav_stationery">Stationery</h3>
+            <p style="margin-bottom: 1.5rem; font-size: 0.95rem; opacity: 0.8;" data-translate="card_stationery_desc">Printing, photocopy, law act books, and other academic materials.</p>
+            <div class="card-actions">
+              <a href="stationery.html" class="btn" data-translate="explore">Explore Page</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Restaurant Card -->
+        <article class="card">
+          <div class="card-img-container">
+            <img src="images/restaurant.png" alt="Restaurant Service" class="card-img">
+          </div>
+          <div class="card-content">
+            <h3 class="card-title" data-translate="nav_restaurants">Restaurants</h3>
+            <p style="margin-bottom: 1.5rem; font-size: 0.95rem; opacity: 0.8;" data-translate="card_restaurant_desc">Fast food and fast-casual dining options around campus.</p>
+            <div class="card-actions">
+              <a href="restaurants.html" class="btn" data-translate="explore">Explore Page</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Drinks Card -->
+        <article class="card">
+          <div class="card-img-container">
+            <img src="images/drinks.png" alt="Drinks Service" class="card-img">
+          </div>
+          <div class="card-content">
+            <h3 class="card-title" data-translate="nav_drinks">Water & Drinks</h3>
+            <p style="margin-bottom: 1.5rem; font-size: 0.95rem; opacity: 0.8;" data-translate="card_drinks_desc">Fresh juices, fruit mixes, and delivery of soft drinks around campus.</p>
+            <div class="card-actions">
+              <a href="drinks.html" class="btn" data-translate="explore">Explore Page</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Apartments Card -->
+        <article class="card">
+          <div class="card-img-container">
+            <img src="images/apartments.png" alt="Apartment Service" class="card-img">
+          </div>
+          <div class="card-content">
+            <h3 class="card-title" data-translate="nav_apartments">Apartment Dealers</h3>
+            <p style="margin-bottom: 1.5rem; font-size: 0.95rem; opacity: 0.8;" data-translate="card_apartments_desc">Find budget and luxury apartments near the university campus.</p>
+            <div class="card-actions">
+              <a href="apartments.html" class="btn" data-translate="explore">Explore Page</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section class="section" id="about">
+      <h2 class="section-title scroll-typewriter" data-translate="section_about">About Us</h2>
+      <div class="about-grid">
+        <div>
+          <p style="margin-bottom: 1.5rem; font-size: 1.05rem;" data-translate="about_desc">Campus Hub Digital System is a comprehensive platform built to bridge the gap between local campus businesses and university students. We simplify student life by putting housing search, printing services, food ordering, and hydration requests into a centralized portal.</p>
+        </div>
+        <div class="contact-info">
+          
+          <div class="contact-item">
+            <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+            <div class="contact-details">
+              <h5 data-translate="about_location">Physical Location</h5>
+              <p data-translate="about_location_detail">University Main Road, Block G, Campus Center</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+            <div class="contact-details">
+              <h5 data-translate="about_phone">Contact Phone</h5>
+              <a href="tel:+255712345678">+255 712 345 678</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+            <div class="contact-details">
+              <h5 data-translate="about_email">Email Address</h5>
+              <a href="mailto:info@campushub.ac.tz">info@campushub.ac.tz</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-details">
+              <h5 data-translate="about_socials">Follow Us</h5>
+              <div class="social-links">
+                <a href="#" class="social-icon" aria-label="Facebook">
+                  <svg viewBox="0 0 24 24"><path d="M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2m13 2h-2.5A3.5 3.5 0 0 0 12 8.5V11h-2v3h2v7h3v-7h3v-3h-3V9a1 1 0 0 1 1-1h2V5z"/></svg>
+                </a>
+                <a href="#" class="social-icon" aria-label="Twitter">
+                  <svg viewBox="0 0 24 24"><path d="M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2m13 4.25c-.5.2-.9.5-1.4.6.5-.3.9-.8 1.1-1.4-.5.3-1 .5-1.6.6-.5-.5-1.1-.8-1.9-.8-1.5 0-2.7 1.2-2.7 2.7 0 .2 0 .4.1.6-2.2-.1-4.1-1.2-5.4-2.7-.2.4-.4.8-.4 1.3 0 .9.5 1.7 1.2 2.2-.4 0-.8-.1-1.2-.3v.1c0 1.3.9 2.4 2.1 2.6-.2.1-.5.1-.8.1h-.4c.3 1 1.3 1.8 2.4 1.8-1 1-2.2 1.6-3.7 1.6h-.7c1.1.7 2.5 1.1 4 1.1 4.8 0 7.4-4 7.4-7.4v-.3c.6-.4 1-.9 1.4-1.5z"/></svg>
+                </a>
+                <a href="#" class="social-icon" aria-label="Instagram">
+                  <svg viewBox="0 0 24 24"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.8 2a3.8 3.8 0 0 0-3.8 3.8v8.4c0 2.1 1.7 3.8 3.8 3.8h8.4c2.1 0 3.8-1.7 3.8-3.8V7.8c0-2.1-1.7-3.8-3.8-3.8H7m5 4a4 4 0 0 1 4 4 4 4 0 0 1-4 4 4 4 0 0 1-4-4 4 4 0 0 1 4-4m0 2a2 2 0 0 0-2 2 2 2 0 0 0 2 2 2 2 0 0 0 2-2 2 2 0 0 0-2-2m4.75-2.25a.75.75 0 0 0-.75.75.75.75 0 0 0 .75.75.75.75 0 0 0 .75-.75.75.75 0 0 0-.75-.75z"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section" id="faqs">
+      <h2 class="section-title scroll-typewriter" data-translate="section_faqs">Frequently Asked Questions</h2>
+      <div class="faq-list">
+        
+        <div class="faq-item">
+          <button class="faq-question">
+            <span data-translate="faq_1_q">How can I order food or drinks through Campus Hub?</span>
+            <svg width="14" height="14" viewBox="0 0 24 24"><path d="M16.59 8.59L12 13.17 7.41 8.59 6 10l6 6 6-6z"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p data-translate="faq_1_a">Navigate to the Restaurants or Water & Drinks pages, select your favorite vendor, click the 'Order Now' button, log in to your account, and complete your order selection.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span data-translate="faq_2_q">Can I list my business on the platform?</span>
+            <svg width="14" height="14" viewBox="0 0 24 24"><path d="M16.59 8.59L12 13.17 7.41 8.59 6 10l6 6 6-6z"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p data-translate="faq_2_a">Yes! Click the Settings icon in the navigation bar, select 'Login', choose 'Businessman', and fill in your business registration details to list your store.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span data-translate="faq_3_q">Is there a delivery fee for items ordered?</span>
+            <svg width="14" height="14" viewBox="0 0 24 24"><path d="M16.59 8.59L12 13.17 7.41 8.59 6 10l6 6 6-6z"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p data-translate="faq_3_a">Many vendors offer free delivery around the university campus. Check the individual vendor cards for specific details about their delivery terms.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span data-translate="faq_4_q">How do I switch the website to Dark Mode?</span>
+            <svg width="14" height="14" viewBox="0 0 24 24"><path d="M16.59 8.59L12 13.17 7.41 8.59 6 10l6 6 6-6z"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p data-translate="faq_4_a">Click on the Settings gear icon in the top right corner and select 'Dark' under the Theme Mode configurations.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Settings Drawer -->
+  <aside id="settings-drawer" class="settings-drawer" aria-labelledby="settings-title">
+    <div class="drawer-header">
+      <h3 id="settings-title" data-translate="settings_title">Settings</h3>
+      <button id="close-drawer" class="close-drawer" aria-label="Close Settings">&times;</button>
+    </div>
+    
+    <!-- Theme Selection -->
+    <div class="settings-group">
+      <h4 data-translate="settings_theme">Theme Mode</h4>
+      <div class="option-selector theme-selector">
+        <button class="active" data-theme="light">Light</button>
+        <button data-theme="dark">Dark</button>
+      </div>
+    </div>
+
+    <!-- Language Selection -->
+    <div class="settings-group">
+      <h4 data-translate="settings_lang">Language</h4>
+      <div class="option-selector lang-selector">
+        <button class="active" data-lang="en">English</button>
+        <button data-lang="sw">Kiswahili</button>
+      </div>
+    </div>
+
+    <!-- Login/Account Management -->
+    <div class="settings-group" style="margin-top: 3rem; border-top: 1px dashed var(--border-color); padding-top: 2rem;">
+      <h4 data-translate="settings_account">Account</h4>
+      <div id="drawer-auth-status" style="margin-bottom: 1rem; display: none;">
+        <span style="font-size: 0.85rem; opacity: 0.7;" data-translate="settings_logged_in_as">Logged in as:</span>
+        <div id="drawer-user-name" style="font-weight: 700; font-size: 1.1rem; word-break: break-word;"></div>
+      </div>
+      <button id="drawer-login-btn" class="btn" style="width: 100%;" data-translate="settings_login_btn">Login</button>
+    </div>
+  </aside>
+
+  <!-- Modal Backdrop Overlay -->
+  <div id="modal-overlay" class="modal-overlay"></div>
+
+  <!-- Authentication Modal -->
+  <div id="auth-modal" class="auth-modal">
+    <h3 data-translate="settings_login_btn">Login</h3>
+    
+    <!-- Account type selector -->
+    <div class="type-selection">
+      <div class="type-card active" data-type="client">
+        <h5 data-translate="auth_client_title">Client</h5>
+        <p data-translate="auth_client_desc">I want to explore services and place orders.</p>
+      </div>
+      <div class="type-card" data-type="businessman">
+        <h5 data-translate="auth_business_title">Businessman</h5>
+        <p data-translate="auth_business_desc">I want to manage my business listing.</p>
+      </div>
+    </div>
+
+    <!-- Client Login Form -->
+    <form id="form-client" class="auth-form active">
+      <div class="form-group">
+        <label for="client-username" data-translate="form_username">Username or Email</label>
+        <input type="text" id="client-username" required>
+      </div>
+      <div class="form-group">
+        <label for="client-password" data-translate="form_password">Password</label>
+        <input type="password" id="client-password" required>
+      </div>
+      <div class="form-actions">
+        <button type="button" class="btn btn-secondary btn-cancel" data-translate="form_cancel">Cancel</button>
+        <button type="submit" class="btn" data-translate="form_submit">Submit</button>
+      </div>
+    </form>
+
+    <!-- Businessman Login Form -->
+    <form id="form-business" class="auth-form">
+      <div class="form-group">
+        <label for="biz-name" data-translate="form_biz_name">Business Name</label>
+        <input type="text" id="biz-name" required>
+      </div>
+      <div class="form-group">
+        <label for="biz-password" data-translate="form_password">Password</label>
+        <input type="password" id="biz-password" required>
+      </div>
+      <div class="form-group">
+        <label for="biz-type" data-translate="form_biz_type">Type of Business</label>
+        <select id="biz-type" required>
+          <option value="" disabled selected data-translate="form_select_type">Select business type...</option>
+          <option value="Stationery" data-translate="form_type_stationery">Stationery</option>
+          <option value="Restaurant" data-translate="form_type_restaurant">Restaurant</option>
+          <option value="Drinks" data-translate="form_type_drinks">Water & Soft Drinks</option>
+          <option value="Apartments" data-translate="form_type_apartments">Apartments</option>
+        </select>
+      </div>
+      <div class="form-actions">
+        <button type="button" class="btn btn-secondary btn-cancel" data-translate="form_cancel">Cancel</button>
+        <button type="submit" class="btn" data-translate="form_submit">Submit</button>
+      </div>
+    </form>
+  </div>
+
+  <!-- Order Simulation Modal (Reusable) -->
+  <div id="order-modal" class="auth-modal order-modal">
+    <h3 data-translate="order_modal_title">Place Your Order</h3>
+    <div id="order-business-name" class="business-header"></div>
+    <form id="form-order">
+      <div class="form-group">
+        <label for="order-qty" data-translate="order_quantity">Quantity</label>
+        <input type="number" id="order-qty" min="1" value="1" required>
+      </div>
+      <div class="form-group">
+        <label for="order-notes" data-translate="order_notes">Additional Notes (e.g. deliver location, flavor preference)</label>
+        <input type="text" id="order-notes">
+      </div>
+      <div class="form-actions">
+        <button type="button" class="btn btn-secondary btn-cancel" data-translate="form_cancel">Cancel</button>
+        <button type="submit" class="btn" data-translate="order_confirm">Confirm Order</button>
+      </div>
+    </form>
+  </div>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-copy">
+        &copy; 2026 Campus Hub Digital System. All rights reserved.
+      </div>
+      <div style="font-size: 0.95rem; font-weight: 700;">
+        CAMPUS HUB
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
